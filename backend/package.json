@@ -1,0 +1,20 @@
+{
+  "name": "mini-rapido-backend",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "build": "node --check src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.1",
+    "cors": "^2.8.1",
+    "dotenv": "^16.4.1",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.1",
+    "rapido-mini-clone": "file:..",
+    "socket.io": "^4.1.3"
+  }
+}
